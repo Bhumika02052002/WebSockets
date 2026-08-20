@@ -11,7 +11,7 @@ Practical WebSockets security study covering handshake analysis, message manipul
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
 1. [What Are WebSockets?](#-what-are-websockets)
 2. [Why WebSockets Are Used](#-why-websockets-are-used)
@@ -38,7 +38,7 @@ Practical WebSockets security study covering handshake analysis, message manipul
 
 ---
 
-# 🔌 What Are WebSockets?
+#  What Are WebSockets?
 
 WebSocket is a communication protocol that provides **persistent, two-way communication** between a client and server over a single connection.
 
@@ -83,7 +83,7 @@ This makes WebSockets useful for applications requiring real-time communication.
 
 ---
 
-# 🚀 Why WebSockets Are Used
+#  Why WebSockets Are Used
 
 Traditional HTTP generally follows a request/response model.
 
@@ -120,7 +120,7 @@ Client ════════════════════════�
 
 ---
 
-# ⚙️ How WebSockets Work
+#  How WebSockets Work
 
 A WebSocket connection normally begins with an HTTP request called a **WebSocket handshake**.
 
@@ -153,7 +153,7 @@ A WebSocket connection normally begins with an HTTP request called a **WebSocket
 
 ---
 
-# 🔄 WebSocket Architecture
+#  WebSocket Architecture
 
 ```text
                  INTERNET
@@ -189,7 +189,7 @@ Every layer can introduce security risks.
 
 ---
 
-# 🤝 WebSocket Handshake
+#  WebSocket Handshake
 
 A simplified handshake looks like:
 
@@ -216,7 +216,7 @@ The connection is then upgraded from HTTP to WebSocket communication.
 
 ---
 
-# 🔁 WebSocket Communication
+#  WebSocket Communication
 
 After the handshake:
 
@@ -246,7 +246,7 @@ The security problem is that developers must **not trust these values simply bec
 
 ---
 
-# ⚠️ Common WebSocket Vulnerabilities
+#  Common WebSocket Vulnerabilities
 
 Important vulnerability classes include:
 
@@ -267,7 +267,7 @@ Important vulnerability classes include:
 
 ---
 
-# 🎯 Cross-Site WebSocket Hijacking
+#  Cross-Site WebSocket Hijacking
 
 Cross-Site WebSocket Hijacking (CSWSH) can occur when a WebSocket server relies on browser credentials but does not properly validate the request's `Origin`.
 
@@ -321,7 +321,7 @@ Also use secure authentication and session controls.
 
 ---
 
-# 🔐 Authentication Problems
+#  Authentication Problems
 
 A WebSocket server should verify authentication.
 
@@ -366,7 +366,7 @@ Ask:
 
 ---
 
-# 🚪 Broken Access Control
+#  Broken Access Control
 
 WebSocket messages can contain identifiers:
 
@@ -418,7 +418,7 @@ The server should determine authorization independently rather than trusting ide
 
 ---
 
-# 💉 WebSocket Injection
+#  WebSocket Injection
 
 WebSocket messages are often JSON or text.
 
@@ -469,7 +469,7 @@ The exact impact depends on how the application processes the message.
 
 ---
 
-# 🧪 Input Validation Problems
+#  Input Validation Problems
 
 Never assume WebSocket messages are trustworthy.
 
@@ -509,7 +509,7 @@ Execute immediately
 
 ---
 
-# 📡 Sensitive Data Exposure
+#  Sensitive Data Exposure
 
 WebSocket connections may transmit:
 
@@ -553,7 +553,7 @@ WebSocket Server
 
 ---
 
-# 💥 DoS / Resource Exhaustion
+# DoS / Resource Exhaustion
 
 WebSocket connections can remain open for long periods.
 
@@ -599,7 +599,7 @@ Use:
 
 ---
 
-# 🔎 How to Find WebSocket Vulnerabilities
+#  How to Find WebSocket Vulnerabilities
 
 A professional testing workflow:
 
@@ -633,7 +633,7 @@ Document evidence
 
 ---
 
-# 🕵️ Step 1 — Identify WebSocket Endpoints
+#  Step 1 — Identify WebSocket Endpoints
 
 Look for:
 
@@ -659,7 +659,7 @@ wss://example.com/socket
 
 ---
 
-# 🧰 Tools
+#  Tools
 
 ## 1. Burp Suite
 
@@ -735,7 +735,7 @@ It can help identify exposed services, but it does not replace application-level
 
 ---
 
-# 🧪 Burp Suite Testing Workflow
+#  Burp Suite Testing Workflow
 
 ### Step 1
 
@@ -822,7 +822,7 @@ Only test systems you own or are explicitly authorized to assess.
 
 ---
 
-# 🧩 WebSocket Vulnerability Testing Matrix
+#  WebSocket Vulnerability Testing Matrix
 
 | Test           | What to Check                                    |
 | -------------- | ------------------------------------------------ |
@@ -841,7 +841,7 @@ Only test systems you own or are explicitly authorized to assess.
 
 ---
 
-# 🛡️ How to Prevent WebSocket Vulnerabilities
+# How to Prevent WebSocket Vulnerabilities
 
 ## 1. Use WSS
 
@@ -1016,7 +1016,7 @@ Reject future protected actions
 
 ---
 
-# 💥 Impact of WebSocket Vulnerabilities
+#  Impact of WebSocket Vulnerabilities
 
 The impact depends on the vulnerable functionality.
 
@@ -1064,7 +1064,7 @@ WebSocket Vulnerability
 
 ---
 
-# 🧠 Example Vulnerability Investigation
+#  Example Vulnerability Investigation
 
 Suppose a chat application sends:
 
@@ -1117,7 +1117,7 @@ The finding should be validated carefully and documented with minimal necessary 
 
 ---
 
-# 📊 Complete WebSocket Security Diagram
+#  Complete WebSocket Security Diagram
 
 ```text
                          ┌─────────────────┐
@@ -1158,7 +1158,7 @@ The finding should be validated carefully and documented with minimal necessary 
 
 ---
 
-# 🔴 Vulnerable Architecture
+#  Vulnerable Architecture
 
 ```text
 Client
@@ -1182,7 +1182,7 @@ Client
 
 ---
 
-# 🟢 Secure Architecture
+#  Secure Architecture
 
 ```text
 Client
@@ -1217,7 +1217,7 @@ Client
 
 ---
 
-# 🧪 Practical Testing Checklist
+#  Practical Testing Checklist
 
 ```text
 [ ] Identify ws:// and wss:// endpoints
@@ -1244,7 +1244,7 @@ Client
 
 ---
 
-# 📝 Reporting a WebSocket Vulnerability
+#  Reporting a WebSocket Vulnerability
 
 A professional vulnerability report should contain:
 
@@ -1303,7 +1303,7 @@ sensitive WebSocket operation.
 
 ---
 
-# 🧰 Recommended Toolkit
+#  Recommended Toolkit
 
 | Tool                 | Purpose                                    |
 | -------------------- | ------------------------------------------ |
@@ -1317,7 +1317,7 @@ sensitive WebSocket operation.
 
 ---
 
-# 🎯 Key Security Principle
+#  Key Security Principle
 
 A WebSocket message is **untrusted input**.
 
@@ -1345,7 +1345,7 @@ Securely return data
 
 ---
 
-# 🏁 Final Takeaway
+#  Final Takeaway
 
 WebSockets provide powerful real-time communication, but their persistent and bidirectional nature introduces additional security considerations.
 
@@ -1378,7 +1378,7 @@ For a cybersecurity/VAPT workflow, focus on **how the application authenticates 
 
 ---
 
-## 📚 References
+##  References
 
 * OWASP WebSocket Security guidance
 * OWASP Web Security Testing Guide
@@ -1388,7 +1388,7 @@ For a cybersecurity/VAPT workflow, focus on **how the application authenticates 
 
 ---
 
-## 🧑‍💻 Portfolio / GitHub Learning Note
+##  Portfolio / GitHub Learning Note
 
 This repository demonstrates practical learning around:
 
